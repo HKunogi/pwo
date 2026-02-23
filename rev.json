@@ -13,7 +13,7 @@
     {
       "Source": "https://github.com/HKunogi/pwo/releases/download/mpq/patch-x.mpq",
       "Dest": "./data/patch-x.mpq",
-      "Rev": "1"
+      "Rev": "2"
     },
     {
       "Source": "https://github.com/HKunogi/pwo/releases/download/mpq/patch-y.mpq",
